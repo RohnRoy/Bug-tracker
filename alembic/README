@@ -1,0 +1,13 @@
+Generic single-database configuration with an async dbapi.
+
+Alembic will create migration scripts in the `versions/` directory.
+
+To create a migration:
+    alembic revision --autogenerate -m "Description of changes"
+
+To apply migrations:
+    alembic upgrade head
+
+To rollback a migration:
+    alembic downgrade -1
+
